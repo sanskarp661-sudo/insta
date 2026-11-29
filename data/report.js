@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-11-28T20:42+05:30",
+ "updated": "2026-11-29T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 30,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 21
  },
  "totals": {
-  "views": 2843,
-  "reach": 2312,
+  "views": 2846,
+  "reach": 2317,
   "likes": 136,
   "comments": 3,
   "saves": 11,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 54.8,
    "caption": "50 MB ka PDF portfolio bheja... aur client ne khola bhi nahi. 😬",
    "verdict": "Early start",
-   "note": "Posted Friday at 9 pm. 112 views and 91 reach after a day, still behind the hotel and restaurant reels. 33% got past 3 seconds and people watched 7.8 s of 55 s, and its 3 saves are the most of any reel, so the people it reaches find it useful.",
-   "views": 112,
-   "reach": 91,
+   "note": "Posted Friday at 9 pm. 115 views and 96 reach after two days, still behind the hotel and restaurant reels. 32% got past 3 seconds and people watched 7.8 s of 55 s, and its 3 saves are the most of any reel, so the people it reaches find it useful.",
+   "views": 115,
+   "reach": 96,
    "likes": 2,
    "comments": 0,
    "saves": 3,
    "shares": 1,
    "avgWatch": 7.8,
-   "past3s": 33.3
+   "past3s": 32.3
   },
   {
    "key": "DgNHjXOibvt",
@@ -548,8 +548,8 @@ window.REPORT = {
   },
   {
    "d": "2026-11-28",
-   "views": 22,
-   "reach": 17
+   "views": 44,
+   "reach": 40
   }
  ],
  "wrong": [
