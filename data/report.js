@@ -590,13 +590,13 @@ window.REPORT = {
   {
    "sev": "high",
    "title": "Most people swipe away in the first 3 seconds",
-   "data": "Only 16% to 46% of viewers got past 3 seconds. Owner ya sales team (16%), Brand reveal and Data entry clerk (18%) are the weakest, while Salon reached 46% and Purani diary 43%.",
-   "fix": "Open on the problem moment, never a logo or setup. Big readable text in frame 1, and the first spoken line under 2 seconds. Copy what Salon (46%), Purani diary (43%) and Sleep Tax (39%) did, which are the best."
+   "data": "Most reels get only 15% to 46% of viewers past 3 seconds. Owner ya sales team (15%), Data entry clerk (18%) and Brand reveal (18%) are the weakest. The new 15 s Digital hisaab reel reached 55%, the best so far, ahead of Salon (46%) and Purani diary (42%).",
+   "fix": "Open on the problem moment, never a logo or setup. Big readable text in frame 1, and the first spoken line under 2 seconds. Copy what Digital hisaab (55%), Salon (46%) and Purani diary (42%) did."
   },
   {
    "sev": "high",
    "title": "The reels are too long for a new page",
-   "data": "People watch 3.3 to 10.6 seconds of 19 to 61 second reels. The 19 s Purani diary reel kept 23% of its length and has the second best hook, so shorter is working. The two newest reels run 51 s and 61 s.",
+   "data": "People watch 3.8 to 10.4 seconds of 15 to 77 second reels. The 15 s Digital hisaab reel kept 31% of its length and has the best hook, so shorter is working. The restaurant and interior reels run 77 s and 55 s.",
    "fix": "Make the next reels 15 to 25 seconds, with one idea per reel and a twist every 3 to 4 seconds. Keep longer reels for when watch time is above 50%."
   },
   {
