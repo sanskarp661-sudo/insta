@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-02T11:42+05:30",
+ "updated": "2026-12-02T14:43+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 31,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 22
  },
  "totals": {
-  "views": 3066,
-  "reach": 2506,
+  "views": 3069,
+  "reach": 2508,
   "likes": 142,
   "comments": 3,
   "saves": 12,
@@ -43,15 +43,15 @@ window.REPORT = {
    "duration": 54.8,
    "caption": "50 MB ka PDF portfolio bheja... aur client ne khola bhi nahi. 😬",
    "verdict": "Early start",
-   "note": "Posted Friday at 9 pm. 123 views and 101 reach after five days; 33% got past 3 seconds and people watched 8.7 s of 55 s. Its 3 saves and 2 shares are among the best on the account, so the people it reaches find it useful.",
-   "views": 125,
-   "reach": 102,
+   "note": "Posted Friday at 9 pm. 128 views and 103 reach after five days; 33% got past 3 seconds and people watched 8.7 s of 55 s. Its 3 saves and 2 shares are among the best on the account, so the people it reaches find it useful.",
+   "views": 128,
+   "reach": 103,
    "likes": 3,
    "comments": 0,
    "saves": 3,
    "shares": 2,
-   "avgWatch": 8.6,
-   "past3s": 32.4
+   "avgWatch": 8.7,
+   "past3s": 33.0
   },
   {
    "key": "DgNHjXOibvt",
@@ -64,13 +64,13 @@ window.REPORT = {
    "verdict": "Early start",
    "note": "Posted Thursday at 6 pm. 217 views and 173 reach, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.6 s of 77 s, so tighten the first 3 seconds.",
    "views": 218,
-   "reach": 173,
+   "reach": 174,
    "likes": 4,
    "comments": 3,
    "saves": 2,
    "shares": 1,
    "avgWatch": 8.6,
-   "past3s": 28.6
+   "past3s": 28.1
   },
   {
    "key": "DgK260zqyDr",
@@ -582,8 +582,13 @@ window.REPORT = {
   },
   {
    "d": "2026-12-01",
-   "views": 54,
-   "reach": 45
+   "views": 57,
+   "reach": 47
+  },
+  {
+   "d": "2026-12-02",
+   "views": 3,
+   "reach": 1
   }
  ],
  "wrong": [
