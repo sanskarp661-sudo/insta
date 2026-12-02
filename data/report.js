@@ -602,13 +602,13 @@ window.REPORT = {
   {
    "sev": "medium",
    "title": "No comments at all",
-   "data": "0 comments on 18 reels.",
+   "data": "3 comments on 22 reels, all on the restaurant reel.",
    "fix": "Ask an easy A-or-B question in the video itself ('Aap kaunse owner ho, A ya B?'), not only in the caption, and pin a comment that answers first."
   },
   {
    "sev": "medium",
    "title": "Almost no saves",
-   "data": "6 saves on 2,316 views. Salon, Sleep Tax, Order blame and Owner ka phone got 1 each; the six newest reels except Order blame got none.",
+   "data": "12 saves on 3,063 views. The interior reel has 3 and the restaurant reel 2; most reels have none.",
    "fix": "One 'useful' reel a week: a checklist or '3 free tools' with the list on screen long enough to want to save it."
   },
   {
@@ -620,14 +620,14 @@ window.REPORT = {
   {
    "sev": "low",
    "title": "Too few followers for the algorithm to test with",
-   "data": "27 followers, following 0.",
+   "data": "31 followers, following 4.",
    "fix": "Collab posts with local business pages, 10 minutes a day in niche comments, and a pinned 'start here' reel."
   }
  ],
  "good": [
-  "Shares are good: 28 shares on 2,316 views (1.2%). The 'kisi owner ko bhejo' ask works, but the nine newest reels have at most one each, so make that ask in the video too.",
+  "Shares are good: 32 shares on 3,063 views (1.0%). The 'kisi owner ko bhejo' ask works, but most newer reels have one or two each, so make that ask in the video too.",
   "The relatable owner-moment reels (Salon, Purani diary, Sleep Tax, Owner ka phone) have the best hooks. More of this.",
-  "The real brand look is consistent across all 18 reels, so the grid already looks like one brand."
+  "The real brand look is consistent across all 22 reels, so the grid already looks like one brand."
  ],
  "tips": [
   {
