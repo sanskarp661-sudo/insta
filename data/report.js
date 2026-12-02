@@ -2,19 +2,38 @@ window.REPORT = {
  "updated": "2026-12-02T06:33+05:30",
  "account": {
   "handle": "mosaicengine",
-  "followers": 30,
-  "following": 1,
-  "reels": 21
+  "followers": 31,
+  "following": 4,
+  "reels": 22
  },
  "totals": {
-  "views": 2846,
-  "reach": 2317,
-  "likes": 136,
+  "views": 3063,
+  "reach": 2505,
+  "likes": 142,
   "comments": 3,
-  "saves": 11,
-  "shares": 30
+  "saves": 12,
+  "shares": 32
  },
  "reels": [
+  {
+   "key": "DgZIENRA_TE",
+   "title": "Digital hisaab: diary to app",
+   "url": "https://www.instagram.com/reel/DgZIENRA_TE/",
+   "posted": "2026-12-01T10:00",
+   "thumb": "",
+   "duration": 15.0,
+   "caption": "Subah dukan khuli, orders ka shor shuru... aur shaam ko diary mein hisaab hi nahi milta. 😬 Har dukaan wale ka yahi scene hai.",
+   "verdict": "Strong hook",
+   "note": "Posted Tuesday at 10 am. 184 views and 163 reach in under two days; 55% got past 3 seconds, the best hook on the account so far, and people watched 4.7 s of 15 s. Short and one clear problem works.",
+   "views": 184,
+   "reach": 163,
+   "likes": 5,
+   "comments": 0,
+   "saves": 1,
+   "shares": 1,
+   "avgWatch": 4.7,
+   "past3s": 55.0
+  },
   {
    "key": "DgQAj7fCiUP",
    "title": "Interior client portal",
@@ -24,15 +43,15 @@ window.REPORT = {
    "duration": 54.8,
    "caption": "50 MB ka PDF portfolio bheja... aur client ne khola bhi nahi. 😬",
    "verdict": "Early start",
-   "note": "Posted Friday at 9 pm. 115 views and 96 reach after two days, still behind the hotel and restaurant reels. 32% got past 3 seconds and people watched 7.8 s of 55 s, and its 3 saves are the most of any reel, so the people it reaches find it useful.",
-   "views": 115,
-   "reach": 96,
-   "likes": 2,
+   "note": "Posted Friday at 9 pm. 123 views and 101 reach after five days; 33% got past 3 seconds and people watched 8.7 s of 55 s. Its 3 saves and 2 shares are among the best on the account, so the people it reaches find it useful.",
+   "views": 123,
+   "reach": 101,
+   "likes": 3,
    "comments": 0,
    "saves": 3,
-   "shares": 1,
-   "avgWatch": 7.8,
-   "past3s": 32.3
+   "shares": 2,
+   "avgWatch": 8.7,
+   "past3s": 32.7
   },
   {
    "key": "DgNHjXOibvt",
@@ -43,15 +62,15 @@ window.REPORT = {
    "duration": 77.2,
    "caption": "Order 2 ka, kitchen tak pahuncha 1 ka... aur bill 20 minute late. 😬 Weekend pe har restaurant owner ka yahi scene hai.",
    "verdict": "Early start",
-   "note": "Posted Thursday at 6 pm. 210 views and 169 reach so far, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.5 s of 77 s, so tighten the first 3 seconds.",
-   "views": 208,
-   "reach": 168,
+   "note": "Posted Thursday at 6 pm. 217 views and 173 reach, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.6 s of 77 s, so tighten the first 3 seconds.",
+   "views": 217,
+   "reach": 173,
    "likes": 4,
    "comments": 3,
    "saves": 2,
    "shares": 1,
    "avgWatch": 8.6,
-   "past3s": 27.9
+   "past3s": 28.3
   },
   {
    "key": "DgK260zqyDr",
@@ -63,14 +82,14 @@ window.REPORT = {
    "caption": "Customer ne aapka hotel dekha, photos pasand aayi... phir OTA app pe chala gaya. 😬",
    "verdict": "Early start",
    "note": "Posted Wednesday at 9 pm. 136 views and 114 reach so far, one of the best starts since Order blame; 32% got past 3 seconds and people watched 5.4 s of 60 s, so the opening works but most leave long before the free demo offer.",
-   "views": 138,
-   "reach": 116,
+   "views": 140,
+   "reach": 118,
    "likes": 2,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 5.3,
-   "past3s": 31.9
+   "past3s": 32.2
   },
   {
    "key": "Df7dlCokdu4",
@@ -82,14 +101,14 @@ window.REPORT = {
    "caption": "Coaching ki website? Sirf 3 pages chahiye. 🎓",
    "verdict": "Weak hook",
    "note": "Posted Thursday at 9:32 pm, 30 minutes after the boutique reel. 34 views after six days; only 23% got past 3 seconds and people watched 4.8 s of 50.6 s. The opening is not holding people: cut straight to the first problem next time.",
-   "views": 38,
-   "reach": 26,
+   "views": 40,
+   "reach": 28,
    "likes": 6,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 4.5,
-   "past3s": 20.7
+   "avgWatch": 4.4,
+   "past3s": 22.6
   },
   {
    "key": "Df7aHefCHJ0",
@@ -101,14 +120,14 @@ window.REPORT = {
    "caption": "Purani customer ko yaad rakho, wapas aayegi. 👗",
    "verdict": "Good hold, low reach",
    "note": "Posted Thursday at 9 pm. 60 views after six days, 31% past 3 seconds and 7.9 s average watch, the best hold since Salon, but it runs 61 s, our longest, and reach stopped at 48.",
-   "views": 61,
-   "reach": 48,
+   "views": 63,
+   "reach": 49,
    "likes": 4,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 7.4,
-   "past3s": 30.6
+   "avgWatch": 7.5,
+   "past3s": 30.0
   },
   {
    "key": "Df2QjzfExPF",
@@ -120,14 +139,14 @@ window.REPORT = {
    "caption": "Aapka clinic 8 baje band hota hai, lekin patient ki requirement 24/7 hoti hai. 🕒",
    "verdict": "Low reach",
    "note": "Posted Tuesday at 9 pm. 17 views after eight days; past 3 seconds is 21% and average watch 5.2 s, but reach stayed tiny. The hook did not travel.",
-   "views": 17,
-   "reach": 15,
+   "views": 18,
+   "reach": 16,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 5.1,
-   "past3s": 21.4
+   "avgWatch": 4.7,
+   "past3s": 20.0
   },
   {
    "key": "DfwMVsTjbmW",
@@ -139,14 +158,14 @@ window.REPORT = {
    "caption": "Lead 2 baje aaya. Call 5 baje gaya. 🏢💸",
    "verdict": "Weak hook",
    "note": "60 views after six days, only 23.6% got past 3 seconds (in the bottom half) and people watched 5.5 s of 36.9 s. Views have nearly stopped: the opening is losing people.",
-   "views": 62,
-   "reach": 52,
+   "views": 64,
+   "reach": 54,
    "likes": 5,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 5.4,
-   "past3s": 22.8
+   "past3s": 25.4
   },
   {
    "key": "Dfr9X1IAL_5",
@@ -158,14 +177,14 @@ window.REPORT = {
    "caption": "₹50,000 ka order... tune ya maine? 😱",
    "verdict": "Average hook, first day",
    "note": "131 views after four days, 35.8% got past 3 seconds (middle of the pack) and people watched 5.0 s of 31 s (16%). 1 save, no shares yet.",
-   "views": 135,
-   "reach": 122,
+   "views": 136,
+   "reach": 123,
    "likes": 7,
    "comments": 0,
    "saves": 1,
    "shares": 0,
-   "avgWatch": 4.9,
-   "past3s": 35.5
+   "avgWatch": 5.0,
+   "past3s": 36.0
   },
   {
    "key": "DfpYhuijOnS",
@@ -202,7 +221,7 @@ window.REPORT = {
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 3.6,
+   "avgWatch": 3.8,
    "past3s": 28.3
   },
   {
@@ -259,7 +278,7 @@ window.REPORT = {
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 4.5,
+   "avgWatch": 4.6,
    "past3s": 18.2
   },
   {
@@ -297,7 +316,7 @@ window.REPORT = {
    "comments": 0,
    "saves": 1,
    "shares": 1,
-   "avgWatch": 10.5,
+   "avgWatch": 10.4,
    "past3s": 38.3
   },
   {
@@ -310,14 +329,14 @@ window.REPORT = {
    "caption": "Aap business ke owner ho, ya apni sales team ke supplier? 🚩",
    "verdict": "Weakest start",
    "note": "16.1% got past 3 seconds, still the lowest of all reels, and 71 views. It went up the same day as Sleep Tax, which took the reach.",
-   "views": 73,
-   "reach": 51,
+   "views": 74,
+   "reach": 52,
    "likes": 7,
    "comments": 0,
    "saves": 0,
    "shares": 2,
-   "avgWatch": 4.6,
-   "past3s": 15.5
+   "avgWatch": 4.7,
+   "past3s": 15.3
   },
   {
    "key": "DfU1nYaIDPh",
@@ -329,14 +348,14 @@ window.REPORT = {
    "caption": "Hisaab tally hua? Nahi. Neend aayi? Woh bhi nahi. 😮‍💨",
    "verdict": "Weak hook, no shares",
    "note": "Only 22.3% got past 3 seconds and people watched 5.5 s of 46 s (12%). Still no shares: a tool-vs-tool topic is less sendable than a relatable owner moment.",
-   "views": 189,
-   "reach": 158,
+   "views": 190,
+   "reach": 159,
    "likes": 7,
    "comments": 0,
    "saves": 1,
    "shares": 0,
    "avgWatch": 5.3,
-   "past3s": 20.9
+   "past3s": 21.3
   },
   {
    "key": "owner-ka-phone",
@@ -345,14 +364,14 @@ window.REPORT = {
    "url": "https://www.instagram.com/reel/DfTtGX5oI7h/",
    "thumb": "img/reels/owner-ka-phone.jpg",
    "duration": 45.5,
-   "views": 293,
-   "reach": 239,
+   "views": 294,
+   "reach": 240,
    "likes": 7,
    "comments": 0,
    "saves": 1,
    "shares": 4,
-   "avgWatch": 7.8,
-   "past3s": 35.9,
+   "avgWatch": 7.7,
+   "past3s": 36.1,
    "caption": "Family: \"Thoda phone side mein rakho.\" Owner: \"Bas ek minute... ek order aaya hai.\"",
    "verdict": "Strong hook",
    "note": "36.1% got past 3 seconds, behind Salon, Purani diary and Sleep Tax, and 288 views, the second most. The relatable dialogue opening works."
@@ -364,14 +383,14 @@ window.REPORT = {
    "url": "https://www.instagram.com/reel/DfR6-44oNyp/",
    "thumb": "img/reels/staff-ya-system.jpg",
    "duration": 45.8,
-   "views": 170,
-   "reach": 131,
+   "views": 172,
+   "reach": 133,
    "likes": 14,
    "comments": 0,
    "saves": 0,
    "shares": 2,
-   "avgWatch": 6.2,
-   "past3s": 29.0,
+   "avgWatch": 6.1,
+   "past3s": 29.3,
    "caption": "Agar aapke bina business ek din bhi nahi chalta, toh woh business nahi, naukri hai.",
    "verdict": "Weakest watch time",
    "note": "People watched 6.1 s of 45.8 s (13%). Most likes per view, but no saves: people agreed, but it gave them little reason to send it on."
@@ -383,14 +402,14 @@ window.REPORT = {
    "url": "https://www.instagram.com/reel/DfRLRaYoUgL/",
    "thumb": "img/reels/customer-loss.jpg",
    "duration": 51.4,
-   "views": 113,
-   "reach": 86,
+   "views": 114,
+   "reach": 87,
    "likes": 13,
    "comments": 0,
    "saves": 0,
    "shares": 5,
    "avgWatch": 6.7,
-   "past3s": 26.9,
+   "past3s": 27.7,
    "caption": "Lead aaya, reply 6 ghante baad, aur customer competitor ke paas chala gaya.",
    "verdict": "Lowest reach",
    "note": "Longest reel (51 s) and the lowest reach. Posted 7 hours before Staff ya system on the same day, so the two competed for the same followers."
@@ -550,6 +569,21 @@ window.REPORT = {
    "d": "2026-11-28",
    "views": 44,
    "reach": 40
+  },
+  {
+   "d": "2026-11-29",
+   "views": 27,
+   "reach": 6
+  },
+  {
+   "d": "2026-11-30",
+   "views": 141,
+   "reach": 120
+  },
+  {
+   "d": "2026-12-01",
+   "views": 54,
+   "reach": 45
   }
  ],
  "wrong": [
