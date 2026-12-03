@@ -1,13 +1,13 @@
 window.REPORT = {
- "updated": "2026-12-03T11:42+05:30",
+ "updated": "2026-12-03T14:43+05:30",
  "account": {
   "handle": "mosaicengine",
-  "followers": 31,
+  "followers": 32,
   "following": 4,
   "reels": 22
  },
  "totals": {
-  "views": 3070,
+  "views": 3072,
   "reach": 2509,
   "likes": 142,
   "comments": 3,
@@ -63,14 +63,14 @@ window.REPORT = {
    "caption": "Order 2 ka, kitchen tak pahuncha 1 ka... aur bill 20 minute late. 😬 Weekend pe har restaurant owner ka yahi scene hai.",
    "verdict": "Early start",
    "note": "Posted Thursday at 6 pm. 218 views and 174 reach, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.6 s of 77 s, so tighten the first 3 seconds.",
-   "views": 219,
+   "views": 221,
    "reach": 175,
    "likes": 4,
    "comments": 3,
    "saves": 2,
    "shares": 1,
-   "avgWatch": 8.6,
-   "past3s": 28.5
+   "avgWatch": 8.7,
+   "past3s": 28.9
   },
   {
    "key": "DgK260zqyDr",
@@ -589,6 +589,11 @@ window.REPORT = {
    "d": "2026-12-02",
    "views": 4,
    "reach": 3
+  },
+  {
+   "d": "2026-12-03",
+   "views": 2,
+   "reach": 1
   }
  ],
  "wrong": [
