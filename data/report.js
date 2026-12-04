@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-04T11:42+05:30",
+ "updated": "2026-12-04T14:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 31,
@@ -7,9 +7,9 @@ window.REPORT = {
   "reels": 23
  },
  "totals": {
-  "views": 3082,
-  "reach": 2516,
-  "likes": 130,
+  "views": 3089,
+  "reach": 2522,
+  "likes": 132,
   "comments": 3,
   "saves": 12,
   "shares": 32
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 78.1,
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
-   "note": "Posted Friday at 10 am. Only 9 views in the first hours; 62% got past 3 seconds, but people watched 4.4 s of a 78 s reel, so the length is the risk. Judge it after 48 hours.",
-   "views": 9,
-   "reach": 6,
-   "likes": 2,
+   "note": "Posted Friday at 10 am. 15 views so far and only 31% got past 3 seconds, so the opening line is losing people; those who stay watch about 8 s of 78 s. Judge it after 48 hours.",
+   "views": 15,
+   "reach": 11,
+   "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 4.4,
-   "past3s": 62.5
+   "avgWatch": 8.1,
+   "past3s": 30.8
   },
   {
    "key": "DgZIENRA_TE",
@@ -82,14 +82,14 @@ window.REPORT = {
    "caption": "Order 2 ka, kitchen tak pahuncha 1 ka... aur bill 20 minute late. 😬 Weekend pe har restaurant owner ka yahi scene hai.",
    "verdict": "Early start",
    "note": "Posted Thursday at 6 pm. 221 views and 175 reach, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.6 s of 77 s, so tighten the first 3 seconds.",
-   "views": 221,
-   "reach": 175,
-   "likes": 3,
+   "views": 222,
+   "reach": 176,
+   "likes": 4,
    "comments": 3,
    "saves": 2,
    "shares": 1,
    "avgWatch": 8.7,
-   "past3s": 28.9
+   "past3s": 29.3
   },
   {
    "key": "DgK260zqyDr",
