@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-04T08:42+05:30",
+ "updated": "2026-12-04T11:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 31,
   "following": 4,
-  "reels": 22
+  "reels": 23
  },
  "totals": {
-  "views": 3073,
-  "reach": 2510,
-  "likes": 128,
+  "views": 3082,
+  "reach": 2516,
+  "likes": 130,
   "comments": 3,
   "saves": 12,
   "shares": 32
  },
  "reels": [
+  {
+   "key": "Dgg2dcCR4In",
+   "title": "Agency trap: who owns your code",
+   "url": "https://www.instagram.com/reel/Dgg2dcCR4In/",
+   "posted": "2026-12-04T10:01",
+   "thumb": "",
+   "duration": 78.1,
+   "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
+   "verdict": "Early start",
+   "note": "Posted Friday at 10 am. Only 9 views in the first hours; 62% got past 3 seconds, but people watched 4.4 s of a 78 s reel, so the length is the risk. Judge it after 48 hours.",
+   "views": 9,
+   "reach": 6,
+   "likes": 2,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 4.4,
+   "past3s": 62.5
+  },
   {
    "key": "DgZIENRA_TE",
    "title": "Digital hisaab: diary to app",
