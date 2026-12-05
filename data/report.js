@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-04T20:42+05:30",
+ "updated": "2026-12-05T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 31,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 23
  },
  "totals": {
-  "views": 3092,
-  "reach": 2526,
+  "views": 3101,
+  "reach": 2533,
   "likes": 132,
   "comments": 3,
   "saves": 12,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 78.1,
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
-   "note": "Posted Friday at 10 am. 17 views so far and only 27% got past 3 seconds, so the opening line is losing people; those who stay watch about 7 s of 78 s. Judge it after 48 hours.",
-   "views": 18,
-   "reach": 15,
+   "note": "Posted Friday at 10 am. 26 views after a day; 35% now get past 3 seconds (up from 25%), so the opening is holding better, and those who stay watch about 6.7 s of 78 s. Reach is still small at 21: judge it after 48 hours.",
+   "views": 26,
+   "reach": 21,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 6.8,
-   "past3s": 25.0
+   "avgWatch": 6.7,
+   "past3s": 34.8
   },
   {
    "key": "DgZIENRA_TE",
@@ -44,14 +44,14 @@ window.REPORT = {
    "caption": "Subah dukan khuli, orders ka shor shuru... aur shaam ko diary mein hisaab hi nahi milta. 😬 Har dukaan wale ka yahi scene hai.",
    "verdict": "Strong hook",
    "note": "Posted Tuesday at 10 am. 185 views and 164 reach after three days; 55% got past 3 seconds, the best hook on the account so far, and people watched 5.1 s of 15 s (a third of it). Short and one clear problem works.",
-   "views": 185,
-   "reach": 164,
+   "views": 186,
+   "reach": 165,
    "likes": 5,
    "comments": 0,
    "saves": 1,
    "shares": 1,
    "avgWatch": 5.1,
-   "past3s": 55.3
+   "past3s": 55.0
   },
   {
    "key": "DgQAj7fCiUP",
@@ -616,8 +616,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-04",
-   "views": 5,
-   "reach": 5
+   "views": 14,
+   "reach": 11
   }
  ],
  "wrong": [
