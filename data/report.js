@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-05T17:42+05:30",
+ "updated": "2026-12-05T20:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 31,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 23
  },
  "totals": {
-  "views": 3107,
-  "reach": 2538,
+  "views": 3108,
+  "reach": 2539,
   "likes": 132,
   "comments": 3,
   "saves": 12,
@@ -101,14 +101,14 @@ window.REPORT = {
    "caption": "Customer ne aapka hotel dekha, photos pasand aayi... phir OTA app pe chala gaya. 😬",
    "verdict": "Early start",
    "note": "Posted Wednesday at 9 pm. 136 views and 114 reach so far, one of the best starts since Order blame; 32% got past 3 seconds and people watched 5.4 s of 60 s, so the opening works but most leave long before the free demo offer.",
-   "views": 140,
-   "reach": 118,
+   "views": 141,
+   "reach": 119,
    "likes": 2,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 5.3,
-   "past3s": 32.2
+   "avgWatch": 5.2,
+   "past3s": 32.0
   },
   {
    "key": "Df7dlCokdu4",
