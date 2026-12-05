@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-05T14:42+05:30",
+ "updated": "2026-12-05T17:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 31,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 23
  },
  "totals": {
-  "views": 3101,
-  "reach": 2533,
+  "views": 3107,
+  "reach": 2538,
   "likes": 132,
   "comments": 3,
   "saves": 12,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 78.1,
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
-   "note": "Posted Friday at 10 am. 26 views after a day; 35% now get past 3 seconds (up from 25%), so the opening is holding better, and those who stay watch about 6.7 s of 78 s. Reach is still small at 21: judge it after 48 hours.",
-   "views": 26,
-   "reach": 21,
+   "note": "Posted Friday at 10 am. 31 views after a day and a half; about 30% get past 3 seconds and viewers watch about 6 s of 78 s, so most leave early in a long reel. Reach is still small at 25: judge it after 48 hours.",
+   "views": 31,
+   "reach": 25,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 6.7,
-   "past3s": 34.8
+   "avgWatch": 6.1,
+   "past3s": 29.6
   },
   {
    "key": "DgZIENRA_TE",
@@ -82,14 +82,14 @@ window.REPORT = {
    "caption": "Order 2 ka, kitchen tak pahuncha 1 ka... aur bill 20 minute late. 😬 Weekend pe har restaurant owner ka yahi scene hai.",
    "verdict": "Early start",
    "note": "Posted Thursday at 6 pm. 221 views and 175 reach, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.6 s of 77 s, so tighten the first 3 seconds.",
-   "views": 222,
-   "reach": 176,
+   "views": 223,
+   "reach": 177,
    "likes": 4,
    "comments": 3,
    "saves": 2,
    "shares": 1,
    "avgWatch": 8.7,
-   "past3s": 29.3
+   "past3s": 29.6
   },
   {
    "key": "DgK260zqyDr",
@@ -616,8 +616,13 @@ window.REPORT = {
   },
   {
    "d": "2026-12-04",
-   "views": 14,
-   "reach": 11
+   "views": 19,
+   "reach": 15
+  },
+  {
+   "d": "2026-12-05",
+   "views": 1,
+   "reach": 1
   }
  ],
  "wrong": [
