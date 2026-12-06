@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-06T11:42+05:30",
+ "updated": "2026-12-06T14:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 24
  },
  "totals": {
-  "views": 3118,
-  "reach": 2547,
+  "views": 3146,
+  "reach": 2558,
   "likes": 146,
   "comments": 3,
   "saves": 12,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 25.0,
    "caption": "Business badha, toh aur staff? One connected ERP instead.",
    "verdict": "Early start",
-   "note": "Posted Sunday at 10 am. 10 views and 8 reach in the first hours; half get past 3 seconds but people watch only 2.4 s of 25 s. Too early to judge: check it after 48 hours.",
-   "views": 10,
-   "reach": 8,
+   "note": "Posted Sunday at 10 am. 23 views and 18 reach so far; only 22% get past 3 seconds (it was 50% in the first hour) and people watch 3.6 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
+   "views": 23,
+   "reach": 18,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 2.4,
-   "past3s": 50.0
+   "avgWatch": 3.6,
+   "past3s": 22.2
   },
   {
    "key": "Dgg2dcCR4In",
@@ -43,15 +43,15 @@ window.REPORT = {
    "duration": 78.1,
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
-   "note": "Posted Friday at 10 am. 31 views after two days; about 30% get past 3 seconds and viewers watch about 6 s of 78 s, so most leave early in a long reel. Reach is still small at 25: judge it after 48 hours.",
-   "views": 31,
-   "reach": 25,
+   "note": "Posted Friday at 10 am. 36 views and 26 reach after two days; about 29% get past 3 seconds and viewers watch about 7 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
+   "views": 36,
+   "reach": 26,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 6.1,
-   "past3s": 29.6
+   "avgWatch": 6.8,
+   "past3s": 28.6
   },
   {
    "key": "DgZIENRA_TE",
@@ -63,14 +63,14 @@ window.REPORT = {
    "caption": "Subah dukan khuli, orders ka shor shuru... aur shaam ko diary mein hisaab hi nahi milta. 😬 Har dukaan wale ka yahi scene hai.",
    "verdict": "Strong hook",
    "note": "Posted Tuesday at 10 am. 185 views and 164 reach after three days; 55% got past 3 seconds, the best hook on the account so far, and people watched 5.1 s of 15 s (a third of it). Short and one clear problem works.",
-   "views": 186,
+   "views": 187,
    "reach": 165,
    "likes": 6,
    "comments": 0,
    "saves": 1,
    "shares": 1,
    "avgWatch": 5.1,
-   "past3s": 55.0
+   "past3s": 54.7
   },
   {
    "key": "DgQAj7fCiUP",
@@ -82,14 +82,14 @@ window.REPORT = {
    "caption": "50 MB ka PDF portfolio bheja... aur client ne khola bhi nahi. 😬",
    "verdict": "Early start",
    "note": "Posted Friday at 9 pm. 128 views and 103 reach after a week; 33% got past 3 seconds and people watched 8.6 s of 55 s. Its 3 saves and 2 shares are among the best on the account, so the people it reaches find it useful.",
-   "views": 128,
+   "views": 129,
    "reach": 103,
    "likes": 3,
    "comments": 0,
    "saves": 3,
    "shares": 2,
-   "avgWatch": 8.6,
-   "past3s": 33.0
+   "avgWatch": 8.5,
+   "past3s": 32.7
   },
   {
    "key": "DgNHjXOibvt",
@@ -101,14 +101,14 @@ window.REPORT = {
    "caption": "Order 2 ka, kitchen tak pahuncha 1 ka... aur bill 20 minute late. 😬 Weekend pe har restaurant owner ka yahi scene hai.",
    "verdict": "Early start",
    "note": "Posted Thursday at 6 pm. 221 views and 175 reach, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.6 s of 77 s, so tighten the first 3 seconds.",
-   "views": 223,
+   "views": 224,
    "reach": 177,
    "likes": 5,
    "comments": 3,
    "saves": 2,
    "shares": 1,
    "avgWatch": 8.7,
-   "past3s": 29.6
+   "past3s": 30.0
   },
   {
    "key": "DgK260zqyDr",
@@ -120,14 +120,14 @@ window.REPORT = {
    "caption": "Customer ne aapka hotel dekha, photos pasand aayi... phir OTA app pe chala gaya. 😬",
    "verdict": "Early start",
    "note": "Posted Wednesday at 9 pm. 136 views and 114 reach so far, one of the best starts since Order blame; 32% got past 3 seconds and people watched 5.4 s of 60 s, so the opening works but most leave long before the free demo offer.",
-   "views": 141,
+   "views": 142,
    "reach": 119,
    "likes": 2,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 5.2,
-   "past3s": 32.0
+   "past3s": 31.7
   },
   {
    "key": "Df7dlCokdu4",
@@ -139,14 +139,14 @@ window.REPORT = {
    "caption": "Coaching ki website? Sirf 3 pages chahiye. 🎓",
    "verdict": "Weak hook",
    "note": "Posted Thursday at 9:32 pm, 30 minutes after the boutique reel. 34 views after six days; only 23% got past 3 seconds and people watched 4.8 s of 50.6 s. The opening is not holding people: cut straight to the first problem next time.",
-   "views": 40,
+   "views": 41,
    "reach": 28,
    "likes": 6,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 4.4,
-   "past3s": 22.6
+   "past3s": 25.0
   },
   {
    "key": "Df7aHefCHJ0",
@@ -158,14 +158,14 @@ window.REPORT = {
    "caption": "Purani customer ko yaad rakho, wapas aayegi. 👗",
    "verdict": "Good hold, low reach",
    "note": "Posted Thursday at 9 pm. 60 views after six days, 31% past 3 seconds and 7.9 s average watch, the best hold since Salon, but it runs 61 s, our longest, and reach stopped at 48.",
-   "views": 63,
+   "views": 64,
    "reach": 49,
    "likes": 4,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 7.5,
-   "past3s": 30.0
+   "avgWatch": 7.4,
+   "past3s": 29.4
   },
   {
    "key": "Df2QjzfExPF",
@@ -177,14 +177,14 @@ window.REPORT = {
    "caption": "Aapka clinic 8 baje band hota hai, lekin patient ki requirement 24/7 hoti hai. 🕒",
    "verdict": "Low reach",
    "note": "Posted Tuesday at 9 pm. 17 views after eight days; past 3 seconds is 21% and average watch 5.2 s, but reach stayed tiny. The hook did not travel.",
-   "views": 18,
+   "views": 20,
    "reach": 16,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 4.7,
-   "past3s": 20.0
+   "avgWatch": 5.1,
+   "past3s": 25.0
   },
   {
    "key": "DfwMVsTjbmW",
@@ -196,14 +196,14 @@ window.REPORT = {
    "caption": "Lead 2 baje aaya. Call 5 baje gaya. 🏢💸",
    "verdict": "Weak hook",
    "note": "60 views after six days, only 23.6% got past 3 seconds (in the bottom half) and people watched 5.5 s of 36.9 s. Views have nearly stopped: the opening is losing people.",
-   "views": 64,
+   "views": 65,
    "reach": 54,
    "likes": 5,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 5.4,
-   "past3s": 25.4
+   "avgWatch": 5.3,
+   "past3s": 25.0
   },
   {
    "key": "Dfr9X1IAL_5",
@@ -215,14 +215,14 @@ window.REPORT = {
    "caption": "₹50,000 ka order... tune ya maine? 😱",
    "verdict": "Average hook, first day",
    "note": "131 views after four days, 35.8% got past 3 seconds (middle of the pack) and people watched 5.0 s of 31 s (16%). 1 save, no shares yet.",
-   "views": 136,
+   "views": 137,
    "reach": 123,
    "likes": 7,
    "comments": 0,
    "saves": 1,
    "shares": 0,
    "avgWatch": 5.0,
-   "past3s": 36.0
+   "past3s": 35.7
   },
   {
    "key": "DfpYhuijOnS",
