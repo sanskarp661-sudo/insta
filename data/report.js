@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-06T08:42+05:30",
+ "updated": "2026-12-06T11:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
   "following": 4,
-  "reels": 23
+  "reels": 24
  },
  "totals": {
-  "views": 3108,
-  "reach": 2539,
-  "likes": 145,
+  "views": 3118,
+  "reach": 2547,
+  "likes": 146,
   "comments": 3,
   "saves": 12,
   "shares": 32
  },
  "reels": [
+  {
+   "key": "DgmADy3hs-T",
+   "title": "Connected system: more staff or ERP?",
+   "url": "https://www.instagram.com/reel/DgmADy3hs-T/",
+   "posted": "2026-12-06T10:01",
+   "thumb": "",
+   "duration": 25.0,
+   "caption": "Business badha, toh aur staff? One connected ERP instead.",
+   "verdict": "Early start",
+   "note": "Posted Sunday at 10 am. 10 views and 8 reach in the first hours; half get past 3 seconds but people watch only 2.4 s of 25 s. Too early to judge: check it after 48 hours.",
+   "views": 10,
+   "reach": 8,
+   "likes": 1,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 2.4,
+   "past3s": 50.0
+  },
   {
    "key": "Dgg2dcCR4In",
    "title": "Agency trap: who owns your code",
@@ -24,7 +43,7 @@ window.REPORT = {
    "duration": 78.1,
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
-   "note": "Posted Friday at 10 am. 31 views after a day and a half; about 30% get past 3 seconds and viewers watch about 6 s of 78 s, so most leave early in a long reel. Reach is still small at 25: judge it after 48 hours.",
+   "note": "Posted Friday at 10 am. 31 views after two days; about 30% get past 3 seconds and viewers watch about 6 s of 78 s, so most leave early in a long reel. Reach is still small at 25: judge it after 48 hours.",
    "views": 31,
    "reach": 25,
    "likes": 3,
