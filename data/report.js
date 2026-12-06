@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-06T14:42+05:30",
+ "updated": "2026-12-06T17:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 24
  },
  "totals": {
-  "views": 3146,
-  "reach": 2558,
+  "views": 3148,
+  "reach": 2559,
   "likes": 146,
   "comments": 3,
   "saves": 12,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 25.0,
    "caption": "Business badha, toh aur staff? One connected ERP instead.",
    "verdict": "Early start",
-   "note": "Posted Sunday at 10 am. 23 views and 18 reach so far; only 22% get past 3 seconds (it was 50% in the first hour) and people watch 3.6 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
-   "views": 23,
-   "reach": 18,
+   "note": "Posted Sunday at 10 am. 25 views and 19 reach so far; only 25% get past 3 seconds (it was 50% in the first hour) and people watch 3.5 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
+   "views": 25,
+   "reach": 19,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 3.6,
-   "past3s": 22.2
+   "avgWatch": 3.5,
+   "past3s": 25.0
   },
   {
    "key": "Dgg2dcCR4In",
@@ -640,6 +640,11 @@ window.REPORT = {
   },
   {
    "d": "2026-12-05",
+   "views": 39,
+   "reach": 19
+  },
+  {
+   "d": "2026-12-06",
    "views": 2,
    "reach": 2
   }
