@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-07T14:42+05:30",
+ "updated": "2026-12-07T17:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,9 +7,9 @@ window.REPORT = {
   "reels": 24
  },
  "totals": {
-  "views": 3152,
-  "reach": 2563,
-  "likes": 146,
+  "views": 3156,
+  "reach": 2566,
+  "likes": 147,
   "comments": 3,
   "saves": 12,
   "shares": 32
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 25.0,
    "caption": "Business badha, toh aur staff? One connected ERP instead.",
    "verdict": "Early start",
-   "note": "Posted Sunday at 10 am. 28 views and 22 reach after a day; only 18% get past 3 seconds, the lowest of the recent reels (it was 50% in the first hour), and people watch 3.3 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
-   "views": 28,
-   "reach": 22,
-   "likes": 1,
+   "note": "Posted Sunday at 10 am. 32 views and 24 reach after a day and a half; only 16% get past 3 seconds, the lowest of the recent reels (it was 50% in the first hour), and people watch 3.3 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
+   "views": 32,
+   "reach": 24,
+   "likes": 2,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 3.2,
-   "past3s": 18.2
+   "past3s": 16.0
   },
   {
    "key": "Dgg2dcCR4In",
@@ -45,7 +45,7 @@ window.REPORT = {
    "verdict": "Early start",
    "note": "Posted Friday at 10 am. 37 views and 27 reach after three days; about 28% get past 3 seconds and viewers watch about 7 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
    "views": 37,
-   "reach": 27,
+   "reach": 28,
    "likes": 3,
    "comments": 0,
    "saves": 0,
@@ -645,8 +645,13 @@ window.REPORT = {
   },
   {
    "d": "2026-12-06",
-   "views": 10,
-   "reach": 7
+   "views": 13,
+   "reach": 9
+  },
+  {
+   "d": "2026-12-07",
+   "views": 1,
+   "reach": 1
   }
  ],
  "wrong": [
