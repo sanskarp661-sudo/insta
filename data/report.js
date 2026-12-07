@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-06T20:42+05:30",
+ "updated": "2026-12-07T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 24
  },
  "totals": {
-  "views": 3150,
-  "reach": 2561,
+  "views": 3152,
+  "reach": 2563,
   "likes": 146,
   "comments": 3,
   "saves": 12,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 25.0,
    "caption": "Business badha, toh aur staff? One connected ERP instead.",
    "verdict": "Early start",
-   "note": "Posted Sunday at 10 am. 27 views and 21 reach so far; only 19% get past 3 seconds, the lowest of the recent reels (it was 50% in the first hour), and people watch 3.3 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
-   "views": 27,
-   "reach": 21,
+   "note": "Posted Sunday at 10 am. 28 views and 22 reach after a day; only 18% get past 3 seconds, the lowest of the recent reels (it was 50% in the first hour), and people watch 3.3 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
+   "views": 28,
+   "reach": 22,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 3.3,
-   "past3s": 19.0
+   "avgWatch": 3.2,
+   "past3s": 18.2
   },
   {
    "key": "Dgg2dcCR4In",
@@ -43,15 +43,15 @@ window.REPORT = {
    "duration": 78.1,
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
-   "note": "Posted Friday at 10 am. 36 views and 26 reach after two days; about 29% get past 3 seconds and viewers watch about 7 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
-   "views": 36,
-   "reach": 26,
+   "note": "Posted Friday at 10 am. 37 views and 27 reach after three days; about 28% get past 3 seconds and viewers watch about 7 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
+   "views": 37,
+   "reach": 27,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 6.8,
-   "past3s": 28.6
+   "avgWatch": 6.6,
+   "past3s": 27.6
   },
   {
    "key": "DgZIENRA_TE",
@@ -645,8 +645,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-06",
-   "views": 5,
-   "reach": 4
+   "views": 10,
+   "reach": 7
   }
  ],
  "wrong": [
