@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-07T20:42+05:30",
+ "updated": "2026-12-08T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,7 +7,7 @@ window.REPORT = {
   "reels": 24
  },
  "totals": {
-  "views": 3156,
+  "views": 3157,
   "reach": 2566,
   "likes": 147,
   "comments": 3,
@@ -43,15 +43,15 @@ window.REPORT = {
    "duration": 78.1,
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
-   "note": "Posted Friday at 10 am. 37 views and 27 reach after three days; about 28% get past 3 seconds and viewers watch about 7 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
-   "views": 37,
+   "note": "Posted Friday at 10 am. 38 views and 28 reach after four days; about 27% get past 3 seconds and viewers watch about 6 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
+   "views": 38,
    "reach": 28,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 6.6,
-   "past3s": 27.6
+   "avgWatch": 6.4,
+   "past3s": 26.7
   },
   {
    "key": "DgZIENRA_TE",
@@ -650,8 +650,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-07",
-   "views": 1,
-   "reach": 1
+   "views": 2,
+   "reach": 2
   }
  ],
  "wrong": [
