@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-08T11:42+05:30",
+ "updated": "2026-12-08T14:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
   "following": 4,
-  "reels": 24
+  "reels": 25
  },
  "totals": {
-  "views": 3157,
-  "reach": 2566,
+  "views": 3179,
+  "reach": 2568,
   "likes": 147,
   "comments": 3,
   "saves": 12,
   "shares": 32
  },
  "reels": [
+  {
+   "key": "DgrlJWwRqHN",
+   "title": "Paisa kahan gaya: sale vs galla",
+   "url": "https://www.instagram.com/reel/DgrlJWwRqHN/",
+   "posted": "2026-12-08T14:01",
+   "thumb": "",
+   "duration": 60.0,
+   "caption": "Sale ₹5 lakh, galle mein ₹80,000. Baaki paisa?",
+   "verdict": "First hours",
+   "note": "Posted today 2 PM; only 22 views so far, so the watch numbers are not reliable yet. Judge at 48 hours.",
+   "views": 22,
+   "reach": 2,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 1.8,
+   "past3s": 90.0
+  },
   {
    "key": "DgmADy3hs-T",
    "title": "Connected system: more staff or ERP?",
@@ -650,6 +669,11 @@ window.REPORT = {
   },
   {
    "d": "2026-12-07",
+   "views": 2,
+   "reach": 2
+  },
+  {
+   "d": "2026-12-08",
    "views": 2,
    "reach": 2
   }
