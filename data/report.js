@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-10T08:42+05:30",
+ "updated": "2026-12-10T11:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
   "following": 4,
-  "reels": 25
+  "reels": 26
  },
  "totals": {
-  "views": 3281,
-  "reach": 2671,
+  "views": 3294,
+  "reach": 2680,
   "likes": 147,
   "comments": 3,
   "saves": 12,
   "shares": 32
  },
  "reels": [
+  {
+   "key": "DgwTXWCBDtc",
+   "title": "Hotel: one towel, one star",
+   "url": "https://www.instagram.com/reel/DgwTXWCBDtc/",
+   "posted": "2026-12-10T10:02",
+   "thumb": "",
+   "duration": 42.5,
+   "caption": "Raat 11 baje ek towel maanga... subah review aaya: 1 star.",
+   "verdict": "First hours",
+   "note": "Posted Thursday 10 am. Only 13 views and 9 reach in the first hours; 36% get past 3 seconds, but those who stay watch 7.6 s, a good hold. Judge at 48 hours.",
+   "views": 13,
+   "reach": 9,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 7.6,
+   "past3s": 36.4
+  },
   {
    "key": "DgrlJWwRqHN",
    "title": "Paisa kahan gaya: sale vs galla",
@@ -23,8 +42,8 @@ window.REPORT = {
    "thumb": "",
    "duration": 60.0,
    "caption": "Sale ₹5 lakh, galle mein ₹80,000. Baaki paisa?",
-   "verdict": "First hours",
-   "note": "Posted Tuesday 2 PM. 122 views and 103 reach after about a day, more than the last two reels. 56% get past 3 seconds, the best opening on the account, but people watch 7.2 s of 60 s, so the middle loses them. No likes or shares yet. Judge at 48 hours.",
+   "verdict": "Mixed",
+   "note": "Two days in: 124 views and 105 reach, then it stopped growing. 56% get past 3 seconds, the best opening on the account, but people watch 7.1 s of 60 s, so the middle loses them. No likes, saves or shares. Keep this hook style, cut the reel to about 30 s.",
    "views": 124,
    "reach": 105,
    "likes": 0,
