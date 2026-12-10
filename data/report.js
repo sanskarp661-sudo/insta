@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-10T17:42+05:30",
+ "updated": "2026-12-10T20:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,9 +7,9 @@ window.REPORT = {
   "reels": 26
  },
  "totals": {
-  "views": 3311,
-  "reach": 2696,
-  "likes": 147,
+  "views": 3327,
+  "reach": 2712,
+  "likes": 149,
   "comments": 3,
   "saves": 12,
   "shares": 32
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 42.5,
    "caption": "Raat 11 baje ek towel maanga... subah review aaya: 1 star.",
    "verdict": "First hours",
-   "note": "Posted Thursday 10 am. 22 views and 19 reach so far; only 25% get past 3 seconds and average watch fell to 5 s, so the opening is losing people. Judge at 48 hours.",
-   "views": 30,
-   "reach": 25,
-   "likes": 0,
+   "note": "Posted Thursday 10 am. 44 views and 39 reach on day one; 42% now get past 3 seconds and average watch is 8.9 s, so the opening holds better than it first looked. No shares or saves yet. Judge at 48 hours.",
+   "views": 44,
+   "reach": 39,
+   "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 6.7,
-   "past3s": 30.8
+   "avgWatch": 8.9,
+   "past3s": 42.5
   },
   {
    "key": "DgrlJWwRqHN",
@@ -82,14 +82,14 @@ window.REPORT = {
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
    "note": "Posted Friday at 10 am. 38 views and 28 reach after four days; about 27% get past 3 seconds and viewers watch about 6 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
-   "views": 38,
-   "reach": 28,
+   "views": 39,
+   "reach": 29,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 6.4,
-   "past3s": 26.7
+   "avgWatch": 6.2,
+   "past3s": 25.8
   },
   {
    "key": "DgZIENRA_TE",
@@ -101,14 +101,14 @@ window.REPORT = {
    "caption": "Subah dukan khuli, orders ka shor shuru... aur shaam ko diary mein hisaab hi nahi milta. 😬 Har dukaan wale ka yahi scene hai.",
    "verdict": "Strong hook",
    "note": "Posted Tuesday at 10 am. 185 views and 164 reach after three days; 55% got past 3 seconds, the best hook on the account so far, and people watched 5.1 s of 15 s (a third of it). Short and one clear problem works.",
-   "views": 187,
-   "reach": 165,
-   "likes": 6,
+   "views": 188,
+   "reach": 166,
+   "likes": 7,
    "comments": 0,
    "saves": 1,
    "shares": 1,
    "avgWatch": 5.1,
-   "past3s": 54.7
+   "past3s": 54.9
   },
   {
    "key": "DgQAj7fCiUP",
