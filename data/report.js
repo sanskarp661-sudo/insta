@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-10T14:42+05:30",
+ "updated": "2026-12-10T17:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 26
  },
  "totals": {
-  "views": 3303,
-  "reach": 2690,
+  "views": 3311,
+  "reach": 2696,
   "likes": 147,
   "comments": 3,
   "saves": 12,
@@ -25,14 +25,14 @@ window.REPORT = {
    "caption": "Raat 11 baje ek towel maanga... subah review aaya: 1 star.",
    "verdict": "First hours",
    "note": "Posted Thursday 10 am. 22 views and 19 reach so far; only 25% get past 3 seconds and average watch fell to 5 s, so the opening is losing people. Judge at 48 hours.",
-   "views": 22,
-   "reach": 19,
+   "views": 30,
+   "reach": 25,
    "likes": 0,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 5.0,
-   "past3s": 25.0
+   "avgWatch": 6.7,
+   "past3s": 30.8
   },
   {
    "key": "DgrlJWwRqHN",
