@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-09T20:42+05:30",
+ "updated": "2026-12-10T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 32,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 25
  },
  "totals": {
-  "views": 3279,
-  "reach": 2669,
+  "views": 3281,
+  "reach": 2671,
   "likes": 147,
   "comments": 3,
   "saves": 12,
@@ -25,14 +25,14 @@ window.REPORT = {
    "caption": "Sale ₹5 lakh, galle mein ₹80,000. Baaki paisa?",
    "verdict": "First hours",
    "note": "Posted Tuesday 2 PM. 122 views and 103 reach after about a day, more than the last two reels. 56% get past 3 seconds, the best opening on the account, but people watch 7.2 s of 60 s, so the middle loses them. No likes or shares yet. Judge at 48 hours.",
-   "views": 122,
-   "reach": 103,
+   "views": 124,
+   "reach": 105,
    "likes": 0,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 7.2,
-   "past3s": 55.6
+   "avgWatch": 7.1,
+   "past3s": 55.5
   },
   {
    "key": "DgmADy3hs-T",
@@ -676,6 +676,11 @@ window.REPORT = {
    "d": "2026-12-08",
    "views": 120,
    "reach": 102
+  },
+  {
+   "d": "2026-12-09",
+   "views": 5,
+   "reach": 3
   }
  ],
  "wrong": [
