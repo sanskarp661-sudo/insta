@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-11T08:42+05:30",
+ "updated": "2026-12-11T11:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
@@ -7,9 +7,9 @@ window.REPORT = {
   "reels": 26
  },
  "totals": {
-  "views": 3421,
-  "reach": 2793,
-  "likes": 152,
+  "views": 3424,
+  "reach": 2796,
+  "likes": 154,
   "comments": 3,
   "saves": 12,
   "shares": 32
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 42.5,
    "caption": "Raat 11 baje ek towel maanga... subah review aaya: 1 star.",
    "verdict": "First hours",
-   "note": "Posted Thursday 10 am. Climbed to 137 views and 119 reach after day one; 44% get past 3 seconds and average watch is 8.0 s, one of the better hooks. Still no shares or saves, so the 'bhejo' ask needs to land in the video. Judge at 48 hours.",
-   "views": 137,
-   "reach": 119,
+   "note": "Posted Thursday 10 am. 138 views and 120 reach after a day; 44% get past 3 seconds and average watch is 8.0 s, one of the better hooks. Still no shares or saves, so the 'bhejo' ask needs to land in the video. Judge at 48 hours.",
+   "views": 138,
+   "reach": 120,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 8.0,
-   "past3s": 44.0
+   "past3s": 43.7
   },
   {
    "key": "DgrlJWwRqHN",
@@ -62,15 +62,15 @@ window.REPORT = {
    "duration": 25.0,
    "caption": "Business badha, toh aur staff? One connected ERP instead.",
    "verdict": "Early start",
-   "note": "Posted Sunday at 10 am. 32 views and 24 reach after a day and a half; only 16% get past 3 seconds, the lowest of the recent reels (it was 50% in the first hour), and people watch 3.3 s of 25 s. The opening is losing people: test a sharper first line. Judge it after 48 hours.",
-   "views": 32,
-   "reach": 24,
-   "likes": 2,
+   "note": "Posted Sunday at 10 am. Stalled at 33 views and 25 reach after five days; only 19% get past 3 seconds, the lowest of the recent reels, and people watch 3.2 s of 25 s. The opening loses people: the next reel needs a sharper first line with a number or clock time.",
+   "views": 33,
+   "reach": 25,
+   "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 3.2,
-   "past3s": 16.0
+   "past3s": 19.2
   },
   {
    "key": "Dgg2dcCR4In",
@@ -120,14 +120,14 @@ window.REPORT = {
    "caption": "50 MB ka PDF portfolio bheja... aur client ne khola bhi nahi. 😬",
    "verdict": "Early start",
    "note": "Posted Friday at 9 pm. 128 views and 103 reach after a week; 33% got past 3 seconds and people watched 8.6 s of 55 s. Its 3 saves and 2 shares are among the best on the account, so the people it reaches find it useful.",
-   "views": 129,
-   "reach": 103,
-   "likes": 3,
+   "views": 130,
+   "reach": 104,
+   "likes": 4,
    "comments": 0,
    "saves": 3,
    "shares": 2,
    "avgWatch": 8.5,
-   "past3s": 32.7
+   "past3s": 32.4
   },
   {
    "key": "DgNHjXOibvt",
