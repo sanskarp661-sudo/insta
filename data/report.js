@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-11T11:42+05:30",
+ "updated": "2026-12-11T14:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
@@ -8,7 +8,7 @@ window.REPORT = {
  },
  "totals": {
   "views": 3424,
-  "reach": 2796,
+  "reach": 2797,
   "likes": 154,
   "comments": 3,
   "saves": 12,
@@ -26,7 +26,7 @@ window.REPORT = {
    "verdict": "First hours",
    "note": "Posted Thursday 10 am. 138 views and 120 reach after a day; 44% get past 3 seconds and average watch is 8.0 s, one of the better hooks. Still no shares or saves, so the 'bhejo' ask needs to land in the video. Judge at 48 hours.",
    "views": 138,
-   "reach": 120,
+   "reach": 121,
    "likes": 3,
    "comments": 0,
    "saves": 0,
@@ -703,8 +703,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-10",
-   "views": 122,
-   "reach": 102
+   "views": 125,
+   "reach": 104
   }
  ],
  "wrong": [
