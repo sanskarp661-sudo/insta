@@ -1,15 +1,15 @@
 window.REPORT = {
- "updated": "2026-12-10T20:42+05:30",
+ "updated": "2026-12-11T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
-  "followers": 32,
+  "followers": 33,
   "following": 4,
   "reels": 26
  },
  "totals": {
-  "views": 3327,
-  "reach": 2712,
-  "likes": 149,
+  "views": 3421,
+  "reach": 2793,
+  "likes": 152,
   "comments": 3,
   "saves": 12,
   "shares": 32
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 42.5,
    "caption": "Raat 11 baje ek towel maanga... subah review aaya: 1 star.",
    "verdict": "First hours",
-   "note": "Posted Thursday 10 am. 44 views and 39 reach on day one; 42% now get past 3 seconds and average watch is 8.9 s, so the opening holds better than it first looked. No shares or saves yet. Judge at 48 hours.",
-   "views": 44,
-   "reach": 39,
-   "likes": 1,
+   "note": "Posted Thursday 10 am. Climbed to 137 views and 119 reach after day one; 44% get past 3 seconds and average watch is 8.0 s, one of the better hooks. Still no shares or saves, so the 'bhejo' ask needs to land in the video. Judge at 48 hours.",
+   "views": 137,
+   "reach": 119,
+   "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 8.9,
-   "past3s": 42.5
+   "avgWatch": 8.0,
+   "past3s": 44.0
   },
   {
    "key": "DgrlJWwRqHN",
@@ -44,14 +44,14 @@ window.REPORT = {
    "caption": "Sale ₹5 lakh, galle mein ₹80,000. Baaki paisa?",
    "verdict": "Mixed",
    "note": "Two days in: 124 views and 105 reach, then it stopped growing. 56% get past 3 seconds, the best opening on the account, but people watch 7.1 s of 60 s, so the middle loses them. No likes, saves or shares. Keep this hook style, cut the reel to about 30 s.",
-   "views": 124,
-   "reach": 105,
-   "likes": 0,
+   "views": 125,
+   "reach": 106,
+   "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 7.1,
-   "past3s": 55.5
+   "avgWatch": 7.0,
+   "past3s": 55.0
   },
   {
    "key": "DgmADy3hs-T",
@@ -703,8 +703,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-10",
-   "views": 2,
-   "reach": 2
+   "views": 122,
+   "reach": 102
   }
  ],
  "wrong": [
@@ -729,7 +729,7 @@ window.REPORT = {
   {
    "sev": "medium",
    "title": "Almost no saves",
-   "data": "12 saves on 3,063 views. The interior reel has 3 and the restaurant reel 2; most reels have none.",
+   "data": "12 saves on 3,421 views. The interior reel has 3 and the restaurant reel 2; most reels have none.",
    "fix": "One 'useful' reel a week: a checklist or '3 free tools' with the list on screen long enough to want to save it."
   },
   {
@@ -741,12 +741,12 @@ window.REPORT = {
   {
    "sev": "low",
    "title": "Too few followers for the algorithm to test with",
-   "data": "31 followers, following 4.",
+   "data": "33 followers, following 4.",
    "fix": "Collab posts with local business pages, 10 minutes a day in niche comments, and a pinned 'start here' reel."
   }
  ],
  "good": [
-  "Shares are good: 32 shares on 3,063 views (1.0%). The 'kisi owner ko bhejo' ask works, but most newer reels have one or two each, so make that ask in the video too.",
+  "Shares are good: 32 shares on 3,421 views (0.9%). The 'kisi owner ko bhejo' ask works, but most newer reels have one or two each, so make that ask in the video too.",
   "The relatable owner-moment reels (Salon, Purani diary, Sleep Tax, Owner ka phone) have the best hooks. More of this.",
   "The real brand look is consistent across all 22 reels, so the grid already looks like one brand."
  ],
