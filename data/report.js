@@ -1,20 +1,58 @@
 window.REPORT = {
- "updated": "2026-12-11T17:42+05:30",
+ "updated": "2026-12-19T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
   "following": 4,
-  "reels": 26
+  "reels": 28
  },
  "totals": {
-  "views": 3427,
-  "reach": 2798,
-  "likes": 154,
+  "views": 3719,
+  "reach": 3043,
+  "likes": 160,
   "comments": 3,
-  "saves": 12,
-  "shares": 32
+  "saves": 13,
+  "shares": 33
  },
  "reels": [
+  {
+   "key": "DhGJbbhCKyB",
+   "title": "Do dukaanein: same start, one grew",
+   "url": "https://www.instagram.com/reel/DhGJbbhCKyB/",
+   "posted": "2026-12-18T21:39",
+   "thumb": "",
+   "duration": 64.9,
+   "caption": "Same 40 customers, same 6 staff. Ek dukaan badhi, ek atki.",
+   "verdict": "Best watch time",
+   "note": "Posted Friday 9:39 pm, late, after the 10 am auto-post failed. 154 views and 135 reach in the first day; 48% get past 3 seconds and people watch 12.6 s, the longest average watch on the account. 1 save and 1 share so far. The split-screen story holds people; check AUDIT comments.",
+   "views": 154,
+   "reach": 135,
+   "likes": 1,
+   "comments": 0,
+   "saves": 1,
+   "shares": 1,
+   "avgWatch": 12.6,
+   "past3s": 48.1
+  },
+  {
+   "key": "Dg1c2M3Bcqf",
+   "title": "Café AI: one missed reply, lost table",
+   "url": "https://www.instagram.com/reel/Dg1c2M3Bcqf/",
+   "posted": "2026-12-12T10:02",
+   "thumb": "",
+   "duration": 53.7,
+   "caption": "Ek WhatsApp ka reply nahi gaya, aur 7 logon ki table kisi aur café chali gayi.",
+   "verdict": "Weak hook, no shares",
+   "note": "Posted Saturday 10 am. 125 views and 103 reach after a week; only 32% get past 3 seconds and people watch 4.7 s of 54 s. No saves or shares. The opening needs a clearer problem moment in the first second.",
+   "views": 125,
+   "reach": 103,
+   "likes": 4,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 4.7,
+   "past3s": 31.5
+  },
   {
    "key": "DgwTXWCBDtc",
    "title": "Hotel: one towel, one star",
@@ -23,16 +61,16 @@ window.REPORT = {
    "thumb": "",
    "duration": 42.5,
    "caption": "Raat 11 baje ek towel maanga... subah review aaya: 1 star.",
-   "verdict": "First hours",
-   "note": "Posted Thursday 10 am. 138 views and 120 reach after a day; 44% get past 3 seconds and average watch is 8.0 s, one of the better hooks. Still no shares or saves, so the 'bhejo' ask needs to land in the video. Judge at 48 hours.",
-   "views": 141,
-   "reach": 122,
+   "verdict": "Good hook, low reach",
+   "note": "Posted Thursday 10 am. 148 views and 127 reach after nine days, then it stopped growing. 45% get past 3 seconds and people watch 8.7 s of 42.5 s, one of the better holds. Still no shares or saves, so the 'bhejo' ask needs to land in the video.",
+   "views": 148,
+   "reach": 127,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 7.9,
-   "past3s": 43.7
+   "avgWatch": 8.7,
+   "past3s": 44.7
   },
   {
    "key": "DgrlJWwRqHN",
@@ -62,15 +100,15 @@ window.REPORT = {
    "duration": 25.0,
    "caption": "Business badha, toh aur staff? One connected ERP instead.",
    "verdict": "Early start",
-   "note": "Posted Sunday at 10 am. Stalled at 33 views and 25 reach after five days; only 19% get past 3 seconds, the lowest of the recent reels, and people watch 3.2 s of 25 s. The opening loses people: the next reel needs a sharper first line with a number or clock time.",
-   "views": 33,
-   "reach": 25,
-   "likes": 3,
+   "note": "Posted Sunday at 10 am. Stalled at 37 views and 27 reach; only 21% get past 3 seconds, the lowest of the recent reels, and people watch 3.8 s of 25 s. The opening loses people: the next reel needs a sharper first line with a number or clock time.",
+   "views": 37,
+   "reach": 27,
+   "likes": 4,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 3.2,
-   "past3s": 19.2
+   "avgWatch": 3.8,
+   "past3s": 20.7
   },
   {
    "key": "Dgg2dcCR4In",
@@ -82,14 +120,14 @@ window.REPORT = {
    "caption": "Paisa poora diya. Code aur accounts? Agency ke paas. 🔒",
    "verdict": "Early start",
    "note": "Posted Friday at 10 am. 38 views and 28 reach after four days; about 27% get past 3 seconds and viewers watch about 6 s of 78 s, so most leave early in a long reel. No shares or saves yet: shorter cuts should do better.",
-   "views": 39,
+   "views": 40,
    "reach": 29,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 6.2,
-   "past3s": 25.8
+   "past3s": 28.1
   },
   {
    "key": "DgZIENRA_TE",
@@ -139,14 +177,14 @@ window.REPORT = {
    "caption": "Order 2 ka, kitchen tak pahuncha 1 ka... aur bill 20 minute late. 😬 Weekend pe har restaurant owner ka yahi scene hai.",
    "verdict": "Early start",
    "note": "Posted Thursday at 6 pm. 221 views and 175 reach, the first 3 comments on the account, 2 saves and a share; 28% got past 3 seconds and people watched 8.6 s of 77 s, so tighten the first 3 seconds.",
-   "views": 224,
+   "views": 225,
    "reach": 177,
    "likes": 5,
    "comments": 3,
    "saves": 2,
    "shares": 1,
    "avgWatch": 8.7,
-   "past3s": 30.0
+   "past3s": 30.4
   },
   {
    "key": "DgK260zqyDr",
@@ -708,8 +746,43 @@ window.REPORT = {
   },
   {
    "d": "2026-12-11",
-   "views": 3,
+   "views": 50,
+   "reach": 36
+  },
+  {
+   "d": "2026-12-12",
+   "views": 87,
+   "reach": 71
+  },
+  {
+   "d": "2026-12-13",
+   "views": 0,
+   "reach": 0
+  },
+  {
+   "d": "2026-12-14",
+   "views": 1,
    "reach": 1
+  },
+  {
+   "d": "2026-12-15",
+   "views": 1,
+   "reach": 1
+  },
+  {
+   "d": "2026-12-16",
+   "views": 1,
+   "reach": 0
+  },
+  {
+   "d": "2026-12-17",
+   "views": 1,
+   "reach": 1
+  },
+  {
+   "d": "2026-12-18",
+   "views": 154,
+   "reach": 135
   }
  ],
  "wrong": [
@@ -722,19 +795,19 @@ window.REPORT = {
   {
    "sev": "high",
    "title": "The reels are too long for a new page",
-   "data": "People watch 3.8 to 10.4 seconds of 15 to 77 second reels. The 15 s Digital hisaab reel kept 31% of its length and has the best hook, so shorter is working. The restaurant and interior reels run 77 s and 55 s.",
+   "data": "People watch 3.8 to 12.6 seconds of 15 to 77 second reels. The 15 s Digital hisaab reel kept 31% of its length, and the 65 s Do dukaanein reel holds people for 12.6 s with a clear two-shop story. The restaurant and interior reels run 77 s and 55 s.",
    "fix": "Make the next reels 15 to 25 seconds, with one idea per reel and a twist every 3 to 4 seconds. Keep longer reels for when watch time is above 50%."
   },
   {
    "sev": "medium",
    "title": "No comments at all",
-   "data": "3 comments on 22 reels, all on the restaurant reel.",
+   "data": "3 comments on 28 reels, all on the restaurant reel.",
    "fix": "Ask an easy A-or-B question in the video itself ('Aap kaunse owner ho, A ya B?'), not only in the caption, and pin a comment that answers first."
   },
   {
    "sev": "medium",
    "title": "Almost no saves",
-   "data": "12 saves on 3,421 views. The interior reel has 3 and the restaurant reel 2; most reels have none.",
+   "data": "13 saves on 3,719 views. The interior reel has 3 and the restaurant reel 2; most reels have none.",
    "fix": "One 'useful' reel a week: a checklist or '3 free tools' with the list on screen long enough to want to save it."
   },
   {
@@ -751,9 +824,9 @@ window.REPORT = {
   }
  ],
  "good": [
-  "Shares are good: 32 shares on 3,421 views (0.9%). The 'kisi owner ko bhejo' ask works, but most newer reels have one or two each, so make that ask in the video too.",
+  "Shares are good: 33 shares on 3,719 views (0.9%). The 'kisi owner ko bhejo' ask works, but most newer reels have one or two each, so make that ask in the video too.",
   "The relatable owner-moment reels (Salon, Purani diary, Sleep Tax, Owner ka phone) have the best hooks. More of this.",
-  "The real brand look is consistent across all 22 reels, so the grid already looks like one brand."
+  "The real brand look is consistent across all 28 reels, so the grid already looks like one brand."
  ],
  "tips": [
   {
