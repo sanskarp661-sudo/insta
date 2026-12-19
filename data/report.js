@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-19T11:42+05:30",
+ "updated": "2026-12-19T14:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
   "following": 4,
-  "reels": 28
+  "reels": 29
  },
  "totals": {
-  "views": 3720,
-  "reach": 3044,
+  "views": 3722,
+  "reach": 3046,
   "likes": 161,
   "comments": 3,
   "saves": 13,
   "shares": 33
  },
  "reels": [
+  {
+   "key": "DhH57H6ieCm",
+   "title": "Salon: the 6 pm rush",
+   "url": "https://www.instagram.com/reel/DhH57H6ieCm/",
+   "posted": "2026-12-19T14:02",
+   "thumb": "",
+   "duration": 51.4,
+   "caption": "Shaam 6 baje ka rush har salon owner ko yaad hai. 😅",
+   "verdict": "New",
+   "note": "Posted Saturday 2 pm, numbers still coming in (1 view so far). Judge it at 48 hours on past-3-second %, watch time and shares.",
+   "views": 1,
+   "reach": 1,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 2.3,
+   "past3s": 0.0
+  },
   {
    "key": "DhGJbbhCKyB",
    "title": "Do dukaanein: same start, one grew",
@@ -25,14 +44,14 @@ window.REPORT = {
    "caption": "Same 40 customers, same 6 staff. Ek dukaan badhi, ek atki.",
    "verdict": "Best watch time",
    "note": "Posted Friday 9:39 pm, late, after the 10 am auto-post failed. 154 views and 135 reach in the first day; 48% get past 3 seconds and people watch 12.6 s, the longest average watch on the account. 1 save and 1 share so far. The split-screen story holds people; check AUDIT comments.",
-   "views": 155,
-   "reach": 136,
+   "views": 156,
+   "reach": 137,
    "likes": 2,
    "comments": 0,
    "saves": 1,
    "shares": 1,
-   "avgWatch": 12.5,
-   "past3s": 47.8
+   "avgWatch": 12.4,
+   "past3s": 47.4
   },
   {
    "key": "Dg1c2M3Bcqf",
