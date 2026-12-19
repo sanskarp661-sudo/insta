@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-19T17:42+05:30",
+ "updated": "2026-12-19T20:41+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 29
  },
  "totals": {
-  "views": 3722,
-  "reach": 3046,
+  "views": 3728,
+  "reach": 3050,
   "likes": 161,
   "comments": 3,
   "saves": 13,
@@ -25,14 +25,14 @@ window.REPORT = {
    "caption": "Shaam 6 baje ka rush har salon owner ko yaad hai. 😅",
    "verdict": "New",
    "note": "Posted Saturday 2 pm, numbers still coming in (1 view so far). Judge it at 48 hours on past-3-second %, watch time and shares.",
-   "views": 1,
-   "reach": 1,
+   "views": 4,
+   "reach": 3,
    "likes": 0,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 2.3,
-   "past3s": 0.0
+   "avgWatch": 3.6,
+   "past3s": 25.0
   },
   {
    "key": "DhGJbbhCKyB",
@@ -44,14 +44,14 @@ window.REPORT = {
    "caption": "Same 40 customers, same 6 staff. Ek dukaan badhi, ek atki.",
    "verdict": "Best watch time",
    "note": "Posted Friday 9:39 pm, late, after the 10 am auto-post failed. 154 views and 135 reach in the first day; 48% get past 3 seconds and people watch 12.6 s, the longest average watch on the account. 1 save and 1 share so far. The split-screen story holds people; check AUDIT comments.",
-   "views": 156,
-   "reach": 137,
+   "views": 159,
+   "reach": 139,
    "likes": 2,
    "comments": 0,
    "saves": 1,
    "shares": 1,
-   "avgWatch": 12.4,
-   "past3s": 47.4
+   "avgWatch": 12.2,
+   "past3s": 46.8
   },
   {
    "key": "Dg1c2M3Bcqf",
