@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-20T08:42+05:30",
+ "updated": "2026-12-20T11:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
@@ -7,12 +7,12 @@ window.REPORT = {
   "reels": 29
  },
  "totals": {
-  "views": 3745,
-  "reach": 3061,
+  "views": 3761,
+  "reach": 3076,
   "likes": 161,
   "comments": 3,
   "saves": 13,
-  "shares": 33
+  "shares": 35
  },
  "reels": [
   {
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 51.4,
    "caption": "Shaam 6 baje ka rush har salon owner ko yaad hai. 😅",
    "verdict": "New",
-   "note": "Slow first day: 21 views, only 37% watch past 3 seconds and about 3 s average watch. Judge it at 48 hours; if it stays this low, the opening needs a sharper hook.",
-   "views": 21,
-   "reach": 14,
+   "note": "Weak start: 37 views, only 24% watch past 3 seconds and about 3.5 s average watch, though 2 people shared it. The opening loses most viewers; next salon reel needs a sharper first line.",
+   "views": 37,
+   "reach": 29,
    "likes": 0,
    "comments": 0,
    "saves": 0,
-   "shares": 0,
-   "avgWatch": 3.2,
-   "past3s": 36.8
+   "shares": 2,
+   "avgWatch": 3.5,
+   "past3s": 23.5
   },
   {
    "key": "DhGJbbhCKyB",
