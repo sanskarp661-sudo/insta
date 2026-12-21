@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-20T20:42+05:30",
+ "updated": "2026-12-21T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 29
  },
  "totals": {
-  "views": 3772,
-  "reach": 3089,
+  "views": 3774,
+  "reach": 3090,
   "likes": 161,
   "comments": 3,
   "saves": 14,
@@ -44,14 +44,14 @@ window.REPORT = {
    "caption": "Same 40 customers, same 6 staff. Ek dukaan badhi, ek atki.",
    "verdict": "Best watch time",
    "note": "Posted Friday 9:39 pm, late, after the 10 am auto-post failed. 154 views and 135 reach in the first day; 48% get past 3 seconds and people watch 12.6 s, the longest average watch on the account. 1 save and 1 share so far. The split-screen story holds people; check AUDIT comments.",
-   "views": 159,
-   "reach": 139,
+   "views": 161,
+   "reach": 140,
    "likes": 2,
    "comments": 0,
    "saves": 1,
    "shares": 1,
    "avgWatch": 12.2,
-   "past3s": 46.8
+   "past3s": 46.4
   },
   {
    "key": "Dg1c2M3Bcqf",
@@ -810,8 +810,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-20",
-   "views": 4,
-   "reach": 4
+   "views": 6,
+   "reach": 5
   }
  ],
  "wrong": [
