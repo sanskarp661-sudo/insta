@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-21T20:42+05:30",
+ "updated": "2026-12-22T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
@@ -7,9 +7,9 @@ window.REPORT = {
   "reels": 29
  },
  "totals": {
-  "views": 3774,
-  "reach": 3090,
-  "likes": 161,
+  "views": 3775,
+  "reach": 3091,
+  "likes": 163,
   "comments": 3,
   "saves": 14,
   "shares": 35
@@ -25,14 +25,14 @@ window.REPORT = {
    "caption": "Shaam 6 baje ka rush har salon owner ko yaad hai. 😅",
    "verdict": "New",
    "note": "Weak start: 48 views, only 20% watch past 3 seconds and about 3.5 s average watch, though 2 shares and 1 save. The opening loses most viewers; next salon reel needs a sharper first line.",
-   "views": 48,
-   "reach": 42,
-   "likes": 0,
+   "views": 49,
+   "reach": 43,
+   "likes": 1,
    "comments": 0,
    "saves": 1,
    "shares": 2,
    "avgWatch": 3.5,
-   "past3s": 20.0
+   "past3s": 19.6
   },
   {
    "key": "DhGJbbhCKyB",
@@ -46,11 +46,11 @@ window.REPORT = {
    "note": "Posted Friday 9:39 pm, late, after the 10 am auto-post failed. 154 views and 135 reach in the first day; 48% get past 3 seconds and people watch 12.6 s, the longest average watch on the account. 1 save and 1 share so far. The split-screen story holds people; check AUDIT comments.",
    "views": 161,
    "reach": 140,
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
    "saves": 1,
    "shares": 1,
-   "avgWatch": 12.2,
+   "avgWatch": 12.1,
    "past3s": 46.4
   },
   {
@@ -815,8 +815,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-21",
-   "views": 0,
-   "reach": 0
+   "views": 1,
+   "reach": 1
   }
  ],
  "wrong": [
