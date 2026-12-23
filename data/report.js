@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-22T11:42+05:30",
+ "updated": "2026-12-23T06:31+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
   "following": 4,
-  "reels": 29
+  "reels": 30
  },
  "totals": {
-  "views": 3775,
-  "reach": 3091,
-  "likes": 163,
+  "views": 3898,
+  "reach": 3206,
+  "likes": 167,
   "comments": 3,
   "saves": 14,
   "shares": 35
  },
  "reels": [
+  {
+   "key": "DhPMxvoSAjw",
+   "title": "Bakery: 63 cake orders on WhatsApp",
+   "url": "https://www.instagram.com/reel/DhPMxvoSAjw/",
+   "posted": "2026-12-22T10:01",
+   "thumb": "",
+   "duration": 45.5,
+   "caption": "24 December, bakery ka phone 🎂📱",
+   "verdict": "Decent start",
+   "note": "Posted Tuesday 10 am. 122 views and 114 reach in the first day; 36% get past 3 seconds and people watch 7.9 s of 45 s. No saves or shares yet, so the share CTA has not landed.",
+   "views": 122,
+   "reach": 114,
+   "likes": 3,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 7.9,
+   "past3s": 36.3
+  },
   {
    "key": "DhH57H6ieCm",
    "title": "Salon: the 6 pm rush",
@@ -44,14 +63,14 @@ window.REPORT = {
    "caption": "Same 40 customers, same 6 staff. Ek dukaan badhi, ek atki.",
    "verdict": "Best watch time",
    "note": "Posted Friday 9:39 pm, late, after the 10 am auto-post failed. 154 views and 135 reach in the first day; 48% get past 3 seconds and people watch 12.6 s, the longest average watch on the account. 1 save and 1 share so far. The split-screen story holds people; check AUDIT comments.",
-   "views": 161,
-   "reach": 140,
-   "likes": 3,
+   "views": 162,
+   "reach": 141,
+   "likes": 4,
    "comments": 0,
    "saves": 1,
    "shares": 1,
    "avgWatch": 12.1,
-   "past3s": 46.4
+   "past3s": 46.8
   },
   {
    "key": "Dg1c2M3Bcqf",
@@ -815,8 +834,13 @@ window.REPORT = {
   },
   {
    "d": "2026-12-21",
-   "views": 1,
-   "reach": 1
+   "views": 116,
+   "reach": 108
+  },
+  {
+   "d": "2026-12-22",
+   "views": 8,
+   "reach": 8
   }
  ],
  "wrong": [
