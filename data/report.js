@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-23T20:41+05:30",
+ "updated": "2026-12-24T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 33,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 30
  },
  "totals": {
-  "views": 3898,
-  "reach": 3206,
+  "views": 3900,
+  "reach": 3208,
   "likes": 167,
   "comments": 3,
   "saves": 14,
@@ -31,7 +31,7 @@ window.REPORT = {
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 7.9,
+   "avgWatch": 7.8,
    "past3s": 36.3
   },
   {
@@ -44,14 +44,14 @@ window.REPORT = {
    "caption": "Shaam 6 baje ka rush har salon owner ko yaad hai. 😅",
    "verdict": "New",
    "note": "Weak start: 48 views, only 20% watch past 3 seconds and about 3.5 s average watch, though 2 shares and 1 save. The opening loses most viewers; next salon reel needs a sharper first line.",
-   "views": 49,
-   "reach": 43,
+   "views": 50,
+   "reach": 44,
    "likes": 1,
    "comments": 0,
    "saves": 1,
    "shares": 2,
-   "avgWatch": 3.5,
-   "past3s": 19.6
+   "avgWatch": 3.4,
+   "past3s": 19.1
   },
   {
    "key": "DhGJbbhCKyB",
@@ -69,7 +69,7 @@ window.REPORT = {
    "comments": 0,
    "saves": 1,
    "shares": 1,
-   "avgWatch": 12.1,
+   "avgWatch": 12.0,
    "past3s": 46.8
   },
   {
@@ -101,14 +101,14 @@ window.REPORT = {
    "caption": "Raat 11 baje ek towel maanga... subah review aaya: 1 star.",
    "verdict": "Good hook, low reach",
    "note": "Posted Thursday 10 am. 148 views and 127 reach after nine days, then it stopped growing. 45% get past 3 seconds and people watch 8.7 s of 42.5 s, one of the better holds. Still no shares or saves, so the 'bhejo' ask needs to land in the video.",
-   "views": 148,
-   "reach": 127,
+   "views": 149,
+   "reach": 128,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 8.7,
-   "past3s": 44.7
+   "avgWatch": 8.6,
+   "past3s": 44.4
   },
   {
    "key": "DgrlJWwRqHN",
@@ -844,8 +844,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-23",
-   "views": 0,
-   "reach": 0
+   "views": 2,
+   "reach": 2
   }
  ],
  "wrong": [
