@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-24T20:41+05:30",
+ "updated": "2026-12-25T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
   "following": 4,
-  "reels": 30
+  "reels": 31
  },
  "totals": {
-  "views": 3901,
-  "reach": 3209,
-  "likes": 167,
+  "views": 4027,
+  "reach": 3321,
+  "likes": 168,
   "comments": 3,
   "saves": 14,
   "shares": 35
  },
  "reels": [
+  {
+   "key": "DhVh4oBgvjz",
+   "title": "COD loss: order aaya, paisa nahi",
+   "url": "https://www.instagram.com/reel/DhVh4oBgvjz/",
+   "posted": "2026-12-24T21:01",
+   "thumb": "",
+   "duration": 29.6,
+   "caption": "Order aaya. Paisa nahi, loss aaya. 📦↩️",
+   "verdict": "Strong hook",
+   "note": "Posted Thursday 9 pm, first reel in the new evening slot. 126 views and 112 reach in the first night; 52% get past 3 seconds, the best hook since the Diwali-era reels, and people watch 6.8 s of 30 s. No saves or shares yet.",
+   "views": 126,
+   "reach": 112,
+   "likes": 1,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 6.8,
+   "past3s": 52.2
+  },
   {
    "key": "DhPMxvoSAjw",
    "title": "Bakery: 63 cake orders on WhatsApp",
@@ -849,8 +868,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-24",
-   "views": 0,
-   "reach": 0
+   "views": 123,
+   "reach": 112
   }
  ],
  "wrong": [
