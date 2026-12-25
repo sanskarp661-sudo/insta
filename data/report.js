@@ -24,7 +24,7 @@ window.REPORT = {
    "duration": 29.6,
    "caption": "Order aaya. Paisa nahi, loss aaya. 📦↩️",
    "verdict": "Strong hook",
-   "note": "Posted Thursday 9 pm, first reel in the new evening slot. 126 views and 112 reach in the first night; 52% get past 3 seconds, the best hook since the Diwali-era reels, and people watch 6.8 s of 30 s. No saves or shares yet.",
+   "note": "Posted Thursday 9 pm, first reel in the new evening slot. 126 views and 112 reach in the first night; 52% get past 3 seconds, close to the best of the month (Paisa kahan gaya 55%), and people watch 6.8 s of 30 s. No saves or shares yet.",
    "views": 126,
    "reach": 112,
    "likes": 1,
