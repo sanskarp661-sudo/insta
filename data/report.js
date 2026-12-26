@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-25T20:41+05:30",
+ "updated": "2026-12-26T08:41+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 31
  },
  "totals": {
-  "views": 4031,
-  "reach": 3324,
+  "views": 4032,
+  "reach": 3325,
   "likes": 168,
   "comments": 3,
   "saves": 14,
@@ -44,14 +44,14 @@ window.REPORT = {
    "caption": "24 December, bakery ka phone 🎂📱",
    "verdict": "Decent start",
    "note": "Posted Tuesday 10 am. 122 views and 114 reach in the first day; 36% get past 3 seconds and people watch 7.9 s of 45 s. No saves or shares yet, so the share CTA has not landed.",
-   "views": 122,
-   "reach": 114,
+   "views": 123,
+   "reach": 115,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 7.8,
-   "past3s": 36.3
+   "past3s": 36.0
   },
   {
    "key": "DhH57H6ieCm",
@@ -873,8 +873,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-25",
-   "views": 0,
-   "reach": 0
+   "views": 2,
+   "reach": 2
   }
  ],
  "wrong": [
