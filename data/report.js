@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-26T11:42+05:30",
+ "updated": "2026-12-26T14:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
@@ -8,7 +8,7 @@ window.REPORT = {
  },
  "totals": {
   "views": 4032,
-  "reach": 3325,
+  "reach": 3326,
   "likes": 168,
   "comments": 3,
   "saves": 14,
@@ -64,7 +64,7 @@ window.REPORT = {
    "verdict": "New",
    "note": "Weak start: 48 views, only 20% watch past 3 seconds and about 3.5 s average watch, though 2 shares and 1 save. The opening loses most viewers; next salon reel needs a sharper first line.",
    "views": 50,
-   "reach": 44,
+   "reach": 45,
    "likes": 1,
    "comments": 0,
    "saves": 1,
