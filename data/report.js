@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-27T17:42+05:30",
+ "updated": "2026-12-27T20:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 32
  },
  "totals": {
-  "views": 4248,
-  "reach": 3518,
+  "views": 4256,
+  "reach": 3524,
   "likes": 171,
   "comments": 3,
   "saves": 14,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 37.9,
    "caption": "Har family business mein ek \"sab yaad hai\" wale Papa hote hain. 😅",
    "verdict": "Strong hook",
-   "note": "Posted Saturday 9 pm. 216 views and 192 reach so far, the most of any reel this month; 48% get past 3 seconds and people watch 9 s of 38 s. No saves or shares yet.",
-   "views": 216,
-   "reach": 192,
+   "note": "Posted Saturday 9 pm. 224 views and 198 reach so far, the most of any reel this month; 49% get past 3 seconds and people watch 9 s of 38 s. No saves or shares yet.",
+   "views": 224,
+   "reach": 198,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 9.0,
-   "past3s": 48.2
+   "past3s": 49.0
   },
   {
    "key": "DhVh4oBgvjz",
