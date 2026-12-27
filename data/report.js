@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-26T20:42+05:30",
+ "updated": "2026-12-27T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
   "following": 4,
-  "reels": 31
+  "reels": 32
  },
  "totals": {
-  "views": 4032,
-  "reach": 3326,
-  "likes": 168,
+  "views": 4229,
+  "reach": 3502,
+  "likes": 171,
   "comments": 3,
   "saves": 14,
   "shares": 35
  },
  "reels": [
+  {
+   "key": "DharesJqYB8",
+   "title": "Papa ka dimaag: sab yaad hai",
+   "url": "https://www.instagram.com/reel/DharesJqYB8/",
+   "posted": "2026-12-26T21:01",
+   "thumb": "",
+   "duration": 37.9,
+   "caption": "Har family business mein ek \"sab yaad hai\" wale Papa hote hain. 😅",
+   "verdict": "Strong hook",
+   "note": "Posted Saturday 9 pm. 197 views and 176 reach in the first night, the most of any reel this month; 47% get past 3 seconds and people watch 9 s of 38 s. No saves or shares yet.",
+   "views": 197,
+   "reach": 176,
+   "likes": 3,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 9.0,
+   "past3s": 47.2
+  },
   {
    "key": "DhVh4oBgvjz",
    "title": "COD loss: order aaya, paisa nahi",
@@ -878,8 +897,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-26",
-   "views": 0,
-   "reach": 0
+   "views": 195,
+   "reach": 176
   }
  ],
  "wrong": [
