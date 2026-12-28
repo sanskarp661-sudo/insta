@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-27T20:42+05:30",
+ "updated": "2026-12-28T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 32
  },
  "totals": {
-  "views": 4256,
-  "reach": 3524,
+  "views": 4260,
+  "reach": 3528,
   "likes": 171,
   "comments": 3,
   "saves": 14,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 37.9,
    "caption": "Har family business mein ek \"sab yaad hai\" wale Papa hote hain. 😅",
    "verdict": "Strong hook",
-   "note": "Posted Saturday 9 pm. 224 views and 198 reach so far, the most of any reel this month; 49% get past 3 seconds and people watch 9 s of 38 s. No saves or shares yet.",
-   "views": 224,
-   "reach": 198,
+   "note": "Posted Saturday 9 pm. 225 views and 201 reach so far, the most of any reel this month; 48% get past 3 seconds and people watch 8.9 s of 38 s. No saves or shares yet.",
+   "views": 225,
+   "reach": 201,
    "likes": 3,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 9.0,
-   "past3s": 49.0
+   "avgWatch": 8.9,
+   "past3s": 47.8
   },
   {
    "key": "DhVh4oBgvjz",
@@ -81,15 +81,15 @@ window.REPORT = {
    "duration": 51.4,
    "caption": "Shaam 6 baje ka rush har salon owner ko yaad hai. 😅",
    "verdict": "New",
-   "note": "Weak start: 48 views, only 20% watch past 3 seconds and about 3.5 s average watch, though 2 shares and 1 save. The opening loses most viewers; next salon reel needs a sharper first line.",
-   "views": 50,
+   "note": "Weak start: 52 views, only 19% watch past 3 seconds and about 3.5 s average watch, though 2 shares and 1 save. The opening loses most viewers; next salon reel needs a sharper first line.",
+   "views": 52,
    "reach": 45,
    "likes": 1,
    "comments": 0,
    "saves": 1,
    "shares": 2,
    "avgWatch": 3.4,
-   "past3s": 19.1
+   "past3s": 18.7
   },
   {
    "key": "DhGJbbhCKyB",
@@ -101,14 +101,14 @@ window.REPORT = {
    "caption": "Same 40 customers, same 6 staff. Ek dukaan badhi, ek atki.",
    "verdict": "Best watch time",
    "note": "Posted Friday 9:39 pm, late, after the 10 am auto-post failed. 154 views and 135 reach in the first day; 48% get past 3 seconds and people watch 12.6 s, the longest average watch on the account. 1 save and 1 share so far. The split-screen story holds people; check AUDIT comments.",
-   "views": 163,
-   "reach": 142,
+   "views": 164,
+   "reach": 143,
    "likes": 4,
    "comments": 0,
    "saves": 1,
    "shares": 1,
-   "avgWatch": 11.9,
-   "past3s": 46.5
+   "avgWatch": 11.8,
+   "past3s": 46.2
   },
   {
    "key": "Dg1c2M3Bcqf",
@@ -902,8 +902,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-27",
-   "views": 7,
-   "reach": 5
+   "views": 20,
+   "reach": 15
   }
  ],
  "wrong": [
