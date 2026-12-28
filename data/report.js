@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-28T08:42+05:30",
+ "updated": "2026-12-28T11:41+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
@@ -7,7 +7,7 @@ window.REPORT = {
   "reels": 32
  },
  "totals": {
-  "views": 4260,
+  "views": 4262,
   "reach": 3528,
   "likes": 171,
   "comments": 3,
@@ -44,14 +44,14 @@ window.REPORT = {
    "caption": "Order aaya. Paisa nahi, loss aaya. 📦↩️",
    "verdict": "Strong hook",
    "note": "Posted Thursday 9 pm, first reel in the new evening slot. 126 views and 112 reach in the first night; 52% get past 3 seconds, close to the best of the month (Paisa kahan gaya 55%), and people watch 6.8 s of 30 s. No saves or shares yet.",
-   "views": 130,
+   "views": 132,
    "reach": 115,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 6.8,
-   "past3s": 50.9
+   "past3s": 51.3
   },
   {
    "key": "DhPMxvoSAjw",
