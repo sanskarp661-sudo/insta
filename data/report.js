@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-28T20:42+05:30",
+ "updated": "2026-12-29T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
   "following": 4,
-  "reels": 32
+  "reels": 33
  },
  "totals": {
-  "views": 4265,
-  "reach": 3531,
+  "views": 4373,
+  "reach": 3632,
   "likes": 171,
   "comments": 3,
   "saves": 14,
   "shares": 35
  },
  "reels": [
+  {
+   "key": "Dhf1DfEB0vK",
+   "title": "COD loss part 2: parcel wapas kyun?",
+   "url": "https://www.instagram.com/reel/Dhf1DfEB0vK/",
+   "posted": "2026-12-28T21:01",
+   "thumb": "",
+   "duration": 28.2,
+   "caption": "Confirmed order. Phir bhi parcel wapas? 📦↩️",
+   "verdict": "Weak hook",
+   "note": "Posted Monday 9 pm. 108 views and 101 reach in the first night, but only 27% get past 3 seconds (Part 1 had 51%) and people watch 4.0 s of 28 s. No likes, saves or shares yet; the opening needs a stronger first line.",
+   "views": 108,
+   "reach": 101,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 4.0,
+   "past3s": 27.2
+  },
   {
    "key": "DharesJqYB8",
    "title": "Papa ka dimaag: sab yaad hai",
@@ -907,8 +926,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-28",
-   "views": 3,
-   "reach": 2
+   "views": 111,
+   "reach": 103
   }
  ],
  "wrong": [
