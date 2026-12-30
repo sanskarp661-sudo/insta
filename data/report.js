@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2026-12-29T20:42+05:30",
+ "updated": "2026-12-30T08:41+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 33
  },
  "totals": {
-  "views": 4374,
-  "reach": 3634,
+  "views": 4375,
+  "reach": 3635,
   "likes": 171,
   "comments": 3,
   "saves": 14,
@@ -25,14 +25,14 @@ window.REPORT = {
    "caption": "Confirmed order. Phir bhi parcel wapas? 📦↩️",
    "verdict": "Weak hook",
    "note": "Posted Monday 9 pm. 108 views and 101 reach in the first night, but only 27% get past 3 seconds (Part 1 had 51%) and people watch 4.0 s of 28 s. No likes, saves or shares yet; the opening needs a stronger first line.",
-   "views": 109,
-   "reach": 103,
+   "views": 110,
+   "reach": 104,
    "likes": 0,
    "comments": 0,
    "saves": 0,
    "shares": 0,
    "avgWatch": 4.0,
-   "past3s": 26.9
+   "past3s": 26.7
   },
   {
    "key": "DharesJqYB8",
@@ -931,8 +931,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-29",
-   "views": 0,
-   "reach": 0
+   "views": 1,
+   "reach": 1
   }
  ],
  "wrong": [
