@@ -1,20 +1,39 @@
 window.REPORT = {
- "updated": "2026-12-31T20:42+05:30",
+ "updated": "2027-01-01T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
   "following": 4,
-  "reels": 33
+  "reels": 34
  },
  "totals": {
-  "views": 4375,
-  "reach": 3635,
+  "views": 4386,
+  "reach": 3646,
   "likes": 170,
   "comments": 3,
   "saves": 14,
   "shares": 35
  },
  "reels": [
+  {
+   "key": "DhnjkmSyOMY",
+   "title": "Quotation bheja, client gaya",
+   "url": "https://www.instagram.com/reel/DhnjkmSyOMY/",
+   "posted": "2026-12-31T21:02",
+   "thumb": "",
+   "duration": 33.1,
+   "caption": "Lead aayi. Quotation gaya. Follow-up bhool gaye. Client kisi aur ka ho gaya. 💸",
+   "verdict": "Too early",
+   "note": "Posted New Year's Eve 9 pm, when few people scroll. Only 9 views so far, 25% get past 3 seconds and people watch 2.9 s of 33 s. Judge it after 48 hours.",
+   "views": 9,
+   "reach": 8,
+   "likes": 0,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "avgWatch": 2.9,
+   "past3s": 25.0
+  },
   {
    "key": "Dhf1DfEB0vK",
    "title": "COD loss part 2: parcel wapas kyun?",
@@ -25,14 +44,14 @@ window.REPORT = {
    "caption": "Confirmed order. Phir bhi parcel wapas? 📦↩️",
    "verdict": "Weak hook",
    "note": "Posted Monday 9 pm. 108 views and 101 reach in the first night, but only 27% get past 3 seconds (Part 1 had 51%) and people watch 4.0 s of 28 s. No likes, saves or shares yet; the opening needs a stronger first line.",
-   "views": 110,
-   "reach": 104,
+   "views": 111,
+   "reach": 105,
    "likes": 0,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 4.0,
-   "past3s": 26.7
+   "avgWatch": 3.9,
+   "past3s": 26.4
   },
   {
    "key": "DharesJqYB8",
@@ -44,14 +63,14 @@ window.REPORT = {
    "caption": "Har family business mein ek \"sab yaad hai\" wale Papa hote hain. 😅",
    "verdict": "Strong hook",
    "note": "Posted Saturday 9 pm. 228 views and 203 reach so far, the most of any reel this month; 48% get past 3 seconds and people watch 8.9 s of 38 s. No saves or shares yet.",
-   "views": 228,
-   "reach": 203,
+   "views": 229,
+   "reach": 204,
    "likes": 2,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 8.9,
-   "past3s": 47.8
+   "avgWatch": 8.8,
+   "past3s": 47.6
   },
   {
    "key": "DhVh4oBgvjz",
@@ -64,7 +83,7 @@ window.REPORT = {
    "verdict": "Strong hook",
    "note": "Posted Thursday 9 pm, first reel in the new evening slot. 126 views and 112 reach in the first night; 52% get past 3 seconds, close to the best of the month (Paisa kahan gaya 55%), and people watch 6.8 s of 30 s. No saves or shares yet.",
    "views": 132,
-   "reach": 116,
+   "reach": 117,
    "likes": 1,
    "comments": 0,
    "saves": 0,
@@ -941,8 +960,8 @@ window.REPORT = {
   },
   {
    "d": "2026-12-31",
-   "views": 0,
-   "reach": 0
+   "views": 27,
+   "reach": 17
   }
  ],
  "wrong": [
