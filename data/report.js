@@ -1,5 +1,5 @@
 window.REPORT = {
- "updated": "2027-01-01T20:42+05:30",
+ "updated": "2027-01-02T08:42+05:30",
  "account": {
   "handle": "mosaicengine",
   "followers": 34,
@@ -7,8 +7,8 @@ window.REPORT = {
   "reels": 34
  },
  "totals": {
-  "views": 4393,
-  "reach": 3650,
+  "views": 4394,
+  "reach": 3652,
   "likes": 171,
   "comments": 3,
   "saves": 14,
@@ -24,15 +24,15 @@ window.REPORT = {
    "duration": 33.1,
    "caption": "Lead aayi. Quotation gaya. Follow-up bhool gaye. Client kisi aur ka ho gaya. 💸",
    "verdict": "Too early",
-   "note": "Posted New Year's Eve 9 pm, when few people scroll. Only 16 views so far, 23% get past 3 seconds and people watch 3.3 s of 33 s. Judge it after 48 hours.",
-   "views": 16,
-   "reach": 12,
+   "note": "Posted New Year's Eve 9 pm, when few people scroll. 17 views after 36 hours, only 14% get past 3 seconds and people watch 3 s of 33 s. The opening is losing almost everyone; the next reel needs a stronger first line.",
+   "views": 17,
+   "reach": 14,
    "likes": 1,
    "comments": 0,
    "saves": 0,
    "shares": 0,
-   "avgWatch": 3.3,
-   "past3s": 23.1
+   "avgWatch": 3.0,
+   "past3s": 14.3
   },
   {
    "key": "Dhf1DfEB0vK",
@@ -965,8 +965,8 @@ window.REPORT = {
   },
   {
    "d": "2027-01-01",
-   "views": 8,
-   "reach": 3
+   "views": 12,
+   "reach": 7
   }
  ],
  "wrong": [
